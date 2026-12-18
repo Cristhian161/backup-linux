@@ -1,6 +1,3 @@
-#!/bin/bash
-# Crea un backup comprimido de una carpeta y borra los antiguos.
-# Uso: ./backup.sh CARPETA_ORIGEN [CARPETA_DESTINO]
 set -euo pipefail
 
 origen="${1:-}"
